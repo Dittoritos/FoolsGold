@@ -1,0 +1,10 @@
+{
+    "id": "FoolsGold",
+    "name": "Fool's Gold",
+    "author": ["Dittoritos"],
+    "description": "A mostly Vanilla+ mod that adds new jokers, consumables, blinds, and more to the game.",
+    "prefix": "flsgld",
+    "main_file": "main.lua",
+    "dependencies": ["Steamodded (>=1.0.0~BETA-1814a)"],
+    "version": "0.0.1"
+}
